@@ -7,7 +7,7 @@
  *
  * Icon sources:
  *   - https://skillicons.dev  (e.g. https://skillicons.dev/icons?i=react)
- *   - https://techstack-generator.vercel.app  (e.g. .../react-icon.svg)
+ *   - https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/  (e.g. react/react-original.svg)
  *   - https://devicon.dev  (raw SVGs from devicons/devicon repo)
  *   - Local files in public/ directory (set isLocal: true)
  */
@@ -72,12 +72,12 @@ const config: PortfolioConfig = {
       items: [
         {
           name: 'React',
-          icon: 'https://techstack-generator.vercel.app/react-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
           url: 'https://react.dev',
         },
         {
           name: 'TypeScript',
-          icon: 'https://techstack-generator.vercel.app/ts-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
           url: 'https://www.typescriptlang.org',
         },
         {
@@ -103,7 +103,7 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Python',
-          icon: 'https://techstack-generator.vercel.app/python-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
           url: 'https://www.python.org',
         },
         {
@@ -120,12 +120,12 @@ const config: PortfolioConfig = {
       items: [
         {
           name: 'AWS',
-          icon: 'https://techstack-generator.vercel.app/aws-icon.svg',
+          icon: 'https://skillicons.dev/icons?i=aws',
           url: 'https://aws.amazon.com',
         },
         {
           name: 'Docker',
-          icon: 'https://techstack-generator.vercel.app/docker-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
           url: 'https://www.docker.com',
         },
         { name: 'Git', icon: 'https://skillicons.dev/icons?i=git', url: 'https://git-scm.com' },
@@ -190,7 +190,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View AWS certification',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/aws-icon.svg',
+        src: 'https://skillicons.dev/icons?i=aws',
         width: 50,
         height: 50,
         alt: 'AWS',

@@ -29,12 +29,12 @@ const { username, utcOffset, translations } = Astro.props;
     <div class="github-panel active" data-panel="overview">
       <div class="analytics-row">
         <img data-stat="streak" src={`https://streak-stats.demolab.com?user=${username}&theme=tokyonight&hide_border=true&stroke=0000&background=0D1117&ring=5BCDEC&fire=5BCDEC&currStreakNum=5BCDEC`} alt={translations.analytics.alt.streak} loading="lazy" decoding="async" width="495" height="195">
-        <img data-stat="stats" src={`https://github-readme-stats-sigma-five.vercel.app/api?username=${username}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5BCDEC&icon_color=5BCDEC&text_color=FFFFFF`} alt={translations.analytics.alt.stats} loading="lazy" decoding="async" width="495" height="195">
+        <img data-stat="stats" src={`https://github-readme-stats-fast.vercel.app/api?username=${username}&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5BCDEC&icon_color=5BCDEC&text_color=FFFFFF`} alt={translations.analytics.alt.stats} loading="lazy" decoding="async" width="495" height="195">
       </div>
     </div>
     <div class="github-panel" data-panel="activity">
       <div class="analytics-full">
-        <img data-stat="activity" src={`https://github-readme-activity-graph.vercel.app/graph?username=${username}&theme=tokyo-night&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&hide_border=true`} alt={translations.analytics.alt.activityGraph} loading="lazy" decoding="async" width="800" height="300">
+        <img data-stat="activity" src={`https://ghchart.rshah.org/5BCDEC/${username}`} alt={translations.analytics.alt.activityGraph} loading="lazy" decoding="async" width="800" height="300">
       </div>
     </div>
     <div class="github-panel" data-panel="trophies">
@@ -48,7 +48,7 @@ const { username, utcOffset, translations } = Astro.props;
         <img data-stat="commit-lang" src={`https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=${username}&theme=tokyonight`} alt={translations.analytics.alt.commitLang} loading="lazy" decoding="async" width="495" height="195">
       </div>
       <div class="analytics-row">
-        <img data-stat="top-langs" src={`https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=${username}&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117`} alt={translations.analytics.alt.topLangs} loading="lazy" decoding="async" width="495" height="195">
+        <img data-stat="top-langs" src={`https://github-readme-stats-fast.vercel.app/api/top-langs/?username=${username}&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117`} alt={translations.analytics.alt.topLangs} loading="lazy" decoding="async" width="495" height="195">
       </div>
     </div>
     <div class="github-panel" data-panel="summary">

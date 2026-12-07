@@ -72,7 +72,7 @@ const config: PortfolioConfig = {
       items: [
         {
           name: 'React',
-          icon: 'https://techstack-generator.vercel.app/react-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
           url: 'https://react.dev',
         },
         { name: 'Vue', icon: '/icons/skills/vue.svg', url: 'https://vuejs.org' },
@@ -83,12 +83,12 @@ const config: PortfolioConfig = {
         },
         {
           name: 'TypeScript',
-          icon: 'https://techstack-generator.vercel.app/ts-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
           url: 'https://www.typescriptlang.org',
         },
         {
           name: 'JavaScript',
-          icon: 'https://techstack-generator.vercel.app/js-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
           url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
         },
         {
@@ -98,12 +98,12 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Sass',
-          icon: 'https://techstack-generator.vercel.app/sass-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg',
           url: 'https://sass-lang.com',
         },
         {
           name: 'Redux',
-          icon: 'https://techstack-generator.vercel.app/redux-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg',
           url: 'https://redux.js.org',
         },
         {
@@ -134,12 +134,12 @@ const config: PortfolioConfig = {
         },
         {
           name: 'GraphQL',
-          icon: 'https://techstack-generator.vercel.app/graphql-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg',
           url: 'https://graphql.org',
         },
         {
           name: 'Python',
-          icon: 'https://techstack-generator.vercel.app/python-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
           url: 'https://www.python.org',
         },
         {
@@ -149,17 +149,17 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Django',
-          icon: 'https://techstack-generator.vercel.app/django-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg',
           url: 'https://www.djangoproject.com',
         },
         {
           name: 'Nginx',
-          icon: 'https://techstack-generator.vercel.app/nginx-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg',
           url: 'https://nginx.org',
         },
         {
           name: 'REST API',
-          icon: 'https://techstack-generator.vercel.app/restapi-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg',
           url: 'https://restfulapi.net',
         },
         {
@@ -190,7 +190,7 @@ const config: PortfolioConfig = {
         },
         {
           name: 'MySQL',
-          icon: 'https://techstack-generator.vercel.app/mysql-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg',
           url: 'https://www.mysql.com',
         },
         { name: 'Redis', icon: '/icons/skills/redis.svg', url: 'https://redis.io' },
@@ -212,7 +212,7 @@ const config: PortfolioConfig = {
       items: [
         {
           name: 'AWS',
-          icon: 'https://techstack-generator.vercel.app/aws-icon.svg',
+          icon: 'https://skillicons.dev/icons?i=aws',
           url: 'https://aws.amazon.com',
         },
         {
@@ -222,18 +222,18 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Docker',
-          icon: 'https://techstack-generator.vercel.app/docker-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
           url: 'https://www.docker.com',
         },
         {
           name: 'K8s',
-          icon: 'https://techstack-generator.vercel.app/kubernetes-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg',
           url: 'https://kubernetes.io',
         },
         { name: 'Git', icon: '/icons/skills/git.svg', url: 'https://git-scm.com' },
         {
           name: 'GitHub',
-          icon: 'https://techstack-generator.vercel.app/github-icon.svg',
+          icon: 'https://skillicons.dev/icons?i=github',
           url: 'https://github.com',
         },
         {
@@ -249,7 +249,7 @@ const config: PortfolioConfig = {
       items: [
         {
           name: 'Jest',
-          icon: 'https://techstack-generator.vercel.app/jest-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg',
           url: 'https://jestjs.io',
         },
         {
@@ -264,17 +264,17 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Testing Lib',
-          icon: 'https://techstack-generator.vercel.app/testinglibrary-icon.svg',
+          icon: 'https://cdn.simpleicons.org/testinglibrary/E33332',
           url: 'https://testing-library.com',
         },
         {
           name: 'ESLint',
-          icon: 'https://techstack-generator.vercel.app/eslint-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg',
           url: 'https://eslint.org',
         },
         {
           name: 'Prettier',
-          icon: 'https://techstack-generator.vercel.app/prettier-icon.svg',
+          icon: 'https://skillicons.dev/icons?i=prettier',
           url: 'https://prettier.io',
         },
         {
@@ -300,17 +300,17 @@ const config: PortfolioConfig = {
         },
         {
           name: 'Webpack',
-          icon: 'https://techstack-generator.vercel.app/webpack-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg',
           url: 'https://webpack.js.org',
         },
         {
           name: 'Storybook',
-          icon: 'https://techstack-generator.vercel.app/storybook-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg',
           url: 'https://storybook.js.org',
         },
         {
           name: 'Swift',
-          icon: 'https://techstack-generator.vercel.app/swift-icon.svg',
+          icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg',
           url: 'https://www.swift.org',
         },
         {
@@ -442,7 +442,7 @@ const config: PortfolioConfig = {
       gemName: 'rubocop-hk',
     },
     {
-      icon: 'https://techstack-generator.vercel.app/react-icon.svg',
+      icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
       name: 'image-magnifier',
       url: 'https://www.npmjs.com/package/@hammadxcm/image-magnifier',
       description:
@@ -555,7 +555,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View TypeScript Essential Training certificate',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/ts-icon.svg',
+        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
         width: 50,
         height: 50,
         alt: 'TypeScript',
@@ -569,7 +569,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View MySQL Installation and Configuration certificate',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/mysql-icon.svg',
+        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg',
         width: 50,
         height: 50,
         alt: 'MySQL',
@@ -584,7 +584,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View Learning Git and GitHub certificate',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/github-icon.svg',
+        src: 'https://skillicons.dev/icons?i=github',
         width: 50,
         height: 50,
         alt: 'Git & GitHub',
@@ -598,7 +598,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View Programming for Everybody Python certificate',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/python-icon.svg',
+        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
         width: 50,
         height: 50,
         alt: 'Python',
@@ -613,7 +613,7 @@ const config: PortfolioConfig = {
       ariaLabel: 'View Python Data Structures certificate',
       badge: {
         type: 'image',
-        src: 'https://techstack-generator.vercel.app/python-icon.svg',
+        src: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
         width: 50,
         height: 50,
         alt: 'Python',

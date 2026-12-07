@@ -699,7 +699,7 @@ async function main() {
         {
           href: 'https://example.com/cert1',
           ariaLabel: 'View certification',
-          badge: { type: 'image', src: 'https://techstack-generator.vercel.app/aws-icon.svg', width: 50, height: 50, alt: 'Certification' },
+          badge: { type: 'image', src: 'https://skillicons.dev/icons?i=aws', width: 50, height: 50, alt: 'Certification' },
           category: 'Cloud',
           name: 'Cloud Certification',
           issuer: 'Cloud Provider',

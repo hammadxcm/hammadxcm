@@ -345,7 +345,7 @@ techStack: [
     items: [
       {
         name: 'React',
-        icon: 'https://techstack-generator.vercel.app/react-icon.svg',
+        icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
         url: 'https://react.dev',
       },
       {
@@ -366,7 +366,7 @@ techStack: [
 | Source | URL Pattern | Browse |
 |--------|-------------|--------|
 | SkillIcons | `https://skillicons.dev/icons?i=react` | [skillicons.dev](https://skillicons.dev) |
-| TechStack Generator | `https://techstack-generator.vercel.app/react-icon.svg` | [GitHub](https://github.com/pheralb/techstack-generator) |
+| Devicon (jsDelivr) | `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg` | [GitHub](https://github.com/devicons/devicon) |
 | DevIcon | `https://raw.githubusercontent.com/devicons/devicon/master/icons/{name}/{name}-original.svg` | [devicon.dev](https://devicon.dev) |
 | Local files | Place in `public/`, set `isLocal: true` | — |
 
@@ -442,7 +442,7 @@ certifications: [
     ariaLabel: 'View AWS certification',
     badge: {
       type: 'image',
-      src: 'https://techstack-generator.vercel.app/aws-icon.svg',
+      src: 'https://skillicons.dev/icons?i=aws',
       width: 50,
       alt: 'AWS',
     },

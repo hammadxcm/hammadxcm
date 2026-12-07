@@ -4,13 +4,15 @@
 
 export const langIcons: Record<string, string> = {
   Ruby: '/icons/skills/ruby.svg',
-  JavaScript: 'https://techstack-generator.vercel.app/js-icon.svg',
-  TypeScript: 'https://techstack-generator.vercel.app/ts-icon.svg',
-  Python: 'https://techstack-generator.vercel.app/python-icon.svg',
+  JavaScript:
+    'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
+  TypeScript:
+    'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
+  Python: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
   Go: '/icons/skills/go.svg',
   Rust: '/icons/skills/rust.svg',
   Java: '/icons/skills/java.svg',
-  Swift: 'https://techstack-generator.vercel.app/swift-icon.svg',
+  Swift: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg',
   HTML: '/icons/skills/html.svg',
   CSS: '/icons/skills/css.svg',
   Shell: '/icons/skills/bash.svg',
@@ -21,10 +23,13 @@ export const langIcons: Record<string, string> = {
 
 export const keywordIcons: [string, string][] = [
   ['discord', '/icons/skills/discord.svg'],
-  ['react', 'https://techstack-generator.vercel.app/react-icon.svg'],
+  ['react', 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg'],
   ['rails', '/icons/skills/rails.svg'],
   ['vue', '/icons/skills/vue.svg'],
-  ['docker', 'https://techstack-generator.vercel.app/docker-icon.svg'],
+  [
+    'docker',
+    'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
+  ],
 ];
 
 export function resolveRepoIcon(

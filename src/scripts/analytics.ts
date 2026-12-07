@@ -19,9 +19,9 @@ const GITHUB_STAT_BUILDERS: Record<
   streak: (user, m) =>
     `https://streak-stats.demolab.com?user=${user}&theme=${m.stats}&hide_border=true&stroke=0000&background=${m.streakBg}`,
   stats: (user, m) =>
-    `https://github-readme-stats-sigma-five.vercel.app/api?username=${user}&show_icons=true&theme=${m.stats}&hide_border=true&bg_color=${m.streakBg}`,
+    `https://github-readme-stats-fast.vercel.app/api?username=${user}&show_icons=true&theme=${m.stats}&hide_border=true&bg_color=${m.streakBg}`,
   activity: (user, m) =>
-    `https://github-readme-activity-graph.vercel.app/graph?username=${user}&theme=${m.activityTheme}&bg_color=${m.streakBg}&area=true&hide_border=true`,
+    `https://ghchart.rshah.org/${m.streakBg === '0D1117' ? '5BCDEC' : '0B7285'}/${user}`,
   trophy: (user, m) =>
     `https://github-trophies.vercel.app/?username=${user}&theme=${m.trophy}&no-frame=true&no-bg=false&margin-w=4&column=7`,
   'repos-lang': (user, m) =>
@@ -35,7 +35,7 @@ const GITHUB_STAT_BUILDERS: Record<
   profile: (user, m) =>
     `https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=${user}&theme=${m.summary}`,
   'top-langs': (user, m) =>
-    `https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=${user}&layout=compact&theme=${m.stats}&hide_border=true&bg_color=${m.streakBg}`,
+    `https://github-readme-stats-fast.vercel.app/api/top-langs/?username=${user}&layout=compact&theme=${m.stats}&hide_border=true&bg_color=${m.streakBg}`,
 };
 
 function updateGithubGrid(m: ThemeMapEntry, theme: ThemeName): void {

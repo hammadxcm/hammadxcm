@@ -125,7 +125,7 @@ const hammadKhan = {
 </td>
 <td align="center" width="100">
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="65" height="65" />
 <br><strong>ReactJS</strong>
 <br><sub>⭐⭐⭐⭐</sub>
 </a>
@@ -139,7 +139,7 @@ const hammadKhan = {
 </td>
 <td align="center" width="100">
 <a href="https://graphql.org/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="GraphQL" width="65" height="65" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" width="65" height="65" />
 <br><strong>GraphQL</strong>
 <br><sub>⭐⭐⭐⭐⭐</sub>
 </a>
@@ -153,7 +153,7 @@ const hammadKhan = {
 </td>
 <td align="center" width="100">
 <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="65" height="65" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="65" height="65" />
 <br><strong>Python</strong>
 <br><sub>⭐⭐⭐</sub>
 </a>
@@ -167,13 +167,13 @@ const hammadKhan = {
 <tr>
 <td align="center" width="90">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="55" height="55" />
 <br><sub><b>JavaScript</b></sub>
 </a>
 </td>
 <td align="center" width="90">
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="55" height="55" />
 <br><sub><b>TypeScript</b></sub>
 </a>
 </td>
@@ -196,11 +196,11 @@ const hammadKhan = {
 </a>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/sass-icon.svg" alt="SASS" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="SASS" width="55" height="55" />
 <br><sub><b>SASS</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="Redux" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" alt="Redux" width="55" height="55" />
 <br><sub><b>Redux</b></sub>
 </td>
 <td align="center" width="90">
@@ -210,15 +210,15 @@ const hammadKhan = {
 </tr>
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="Webpack" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg" alt="Webpack" width="55" height="55" />
 <br><sub><b>Webpack</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/gatsby-icon.svg" alt="Gatsby" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gatsby/gatsby-original.svg" alt="Gatsby" width="55" height="55" />
 <br><sub><b>Gatsby</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/storybook-icon.svg" alt="Storybook" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg" alt="Storybook" width="55" height="55" />
 <br><sub><b>Storybook</b></sub>
 </td>
 </tr>
@@ -237,7 +237,7 @@ const hammadKhan = {
 </td>
 <td align="center" width="90">
 <a href="https://graphql-ruby.org/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="GraphQL" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" width="55" height="55" />
 <br><sub><b>GraphQL</b></sub>
 </a>
 </td>
@@ -261,26 +261,26 @@ const hammadKhan = {
 </td>
 <td align="center" width="90">
 <a href="https://marketodevdocs.adobe.com/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/marketo-1.svg" width="55"/>
+<img src="https://www.google.com/s2/favicons?domain=marketo.com&sz=128" width="55"/>
 <br><sub><b>Marketo</b></sub>
 </a>
 </td>
 </tr>
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="REST API" width="55" height="55" />
 <br><sub><b>REST API</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="55" height="55" />
 <br><sub><b>Django</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="55" height="55" />
 <br><sub><b>Java</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="Nginx" width="55" height="55" />
 <br><sub><b>Nginx</b></sub>
 </td>
 </tr>
@@ -305,7 +305,7 @@ const hammadKhan = {
 </td>
 <td align="center" width="100">
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="50" height="50" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="50" height="50" />
 <br><sub>MySQL</sub>
 </a>
 </td>
@@ -331,7 +331,7 @@ const hammadKhan = {
 <tr>
 <td align="center" width="90">
 <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="55" height="55" />
 <br><sub><b>AWS</b></sub>
 </a>
 </td>
@@ -349,12 +349,12 @@ const hammadKhan = {
 </td>
 <td align="center" width="90">
 <a href="https://github.com/" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="55" height="55" />
 <br><sub><b>GitHub</b></sub>
 </a>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="S3/EC2" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=aws" alt="S3/EC2" width="55" height="55" />
 <br><sub><b>S3/EC2</b></sub>
 </td>
 <td align="center" width="90">
@@ -362,7 +362,7 @@ const hammadKhan = {
 <br><sub><b>Sidekiq</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="55" height="55" />
 <br><sub><b>Docker</b></sub>
 </td>
 <td align="center" width="90">
@@ -372,7 +372,7 @@ const hammadKhan = {
 </tr>
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="55" height="55" />
 <br><sub><b>Kubernetes</b></sub>
 </td>
 </tr>
@@ -404,21 +404,21 @@ const hammadKhan = {
 <br><sub><b>Vitest</b></sub>
 </td>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/jest-icon.svg" alt="Jest" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" alt="Jest" width="55" height="55" />
 <br><sub><b>Jest</b></sub>
 </td>
 </tr>
 <tr>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/eslint-icon.svg" alt="ESLint" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg" alt="ESLint" width="55" height="55" />
 <br><sub><b>ESLint</b></sub>
 </td>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/prettier-icon.svg" alt="Prettier" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=prettier" alt="Prettier" width="55" height="55" />
 <br><sub><b>Prettier</b></sub>
 </td>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/testinglibrary-icon.svg" alt="Testing Library" width="55" height="55" />
+<img src="https://cdn.simpleicons.org/testinglibrary/E33332" alt="Testing Library" width="55" height="55" />
 <br><sub><b>Testing Lib</b></sub>
 </td>
 </tr>
@@ -434,11 +434,11 @@ const hammadKhan = {
 <br><sub><b>ChatGPT</b></sub>
 </td>
 <td align="center" width="100">
-<img src="https://pbs.twimg.com/profile_images/1784216516818763776/QrjqUEi8_400x400.jpg" width="55"/>
+<img src="https://cdn.simpleicons.org/claude/D97757" width="55"/>
 <br><sub><b>Claude AI</b></sub>
 </td>
 <td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub Copilot" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub Copilot" width="55" height="55" />
 <br><sub><b>GitHub Copilot</b></sub>
 </td>
 <td align="center" width="100">
@@ -454,35 +454,35 @@ const hammadKhan = {
 <table style="border-spacing: 8px;">
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="C++" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="55" height="55" />
 <br><sub><b>C++</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="C#" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" width="55" height="55" />
 <br><sub><b>C#</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/swift-icon.svg" alt="Swift" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" alt="Swift" width="55" height="55" />
 <br><sub><b>Swift</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/rescript-icon.svg" alt="ReScript" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=rescript" alt="ReScript" width="55" height="55" />
 <br><sub><b>ReScript</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/raspberrypi-icon.svg" alt="Raspberry Pi" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" alt="Raspberry Pi" width="55" height="55" />
 <br><sub><b>Raspberry Pi</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="REST API" width="55" height="55" />
 <br><sub><b>REST API</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="55" height="55" />
 <br><sub><b>Docker</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="55" height="55" />
 <br><sub><b>GitHub</b></sub>
 </td>
 </tr>
@@ -510,7 +510,7 @@ const hammadKhan = {
 <br><sub><b>RubyMine</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://private-user-images.githubusercontent.com/74038190/238200437-de038172-e903-4951-926c-755878deb0b4.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTYwMjEzOTEsIm5iZiI6MTc1NjAyMTA5MSwicGF0aCI6Ii83NDAzODE5MC8yMzgyMDA0MzctZGUwMzgxNzItZTkwMy00OTUxLTkyNmMtNzU1ODc4ZGViMGI0LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA4MjQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwODI0VDA3MzgxMVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM5Zjk0MTI2Y2E3N2I5OGY5NGU4MTBlZDBhMTgyMzA3ZjQ5YTVjOGM2MmE0NjAyZjIxNjJhYzg3OWEyMmY0YzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.7GzWdKq7vjFFK_LLnSNftBKhCY7kQUUpQlz9V3nz0pw" width="55"/>
+<img src="https://resources.jetbrains.com/storage/products/company/brand/logos/PyCharm_icon.svg" width="55"/>
 <br><sub><b>PyCharm</b></sub>
 </td>
 <td align="center" width="90">
@@ -556,7 +556,7 @@ const hammadKhan = {
 <img src="https://img.shields.io/badge/Oct 2025-Present-00bfbf?style=for-the-badge&labelColor=2F3349&color=00bfbf"/>
 <br/><br/>
 <a href="https://nexaquanta.ai/" target="_blank">
-<img src="https://nexaquanta.ai/wp-content/uploads/2024/01/TransParent-h.png" width="120" alt="NexaQuanta"/>
+<img src="https://www.google.com/s2/favicons?domain=nexaquanta.ai&sz=128" width="120" alt="NexaQuanta"/>
 </a>
 </td>
 <td width="600">
@@ -821,7 +821,7 @@ const hammadKhan = {
 <img src="https://img.shields.io/badge/2017-2018-28A745?style=for-the-badge&labelColor=2F3349&color=28A745"/>
 <br/><br/>
 <a href="https://www.engintechnologies.com/" target="_blank">
-<img src="https://www.engintechnologies.com/assets/images/logo/engintechnologies.svg" width="120" alt="Engin Technologies"/>
+<img src="https://img.shields.io/badge/Engin-Technologies-0A66C2?style=for-the-badge&labelColor=2F3349" width="120" alt="Engin Technologies"/>
 </a>
 </td>
 <td width="600">
@@ -1138,7 +1138,7 @@ Zero-dep CLI to kill processes by port
       <img src="https://github-readme-streak-stats.herokuapp.com?user=hammadxcm&theme=tokyonight&hide_border=true&stroke=0000&background=0D1117&ring=5BCDEC&fire=5BCDEC&currStreakNum=5BCDEC" alt="GitHub Streak" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=hammadxcm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5BCDEC&icon_color=5BCDEC&text_color=FFFFFF" alt="GitHub Stats" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=hammadxcm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5BCDEC&icon_color=5BCDEC&text_color=FFFFFF" alt="GitHub Stats" />
     </td>
   </tr>
 </table>
@@ -1162,14 +1162,14 @@ Zero-dep CLI to kill processes by port
 <img src="./generated/metrics.plugin.notable.svg" alt="Notable Contributions" />
 
 ### 🏆 Achievement Gallery
-<img src="https://github-profile-trophy.vercel.app/?username=hammadxcm&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=hammadxcm&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
 
 ### 📊 Comprehensive Analytics Hub
 
 <div align="center">
   
 #### 🔍 Profile Overview
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hammadxcm&theme=tokyonight" alt="Profile Details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hammadxcm&theme=tokyonight" alt="Profile Details" />
 
 <br/>
 
@@ -1177,12 +1177,12 @@ Zero-dep CLI to kill processes by port
 <table>
   <tr>
     <td align="center">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hammadxcm&theme=tokyonight" alt="Repos Per Language" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hammadxcm&theme=tokyonight" alt="Repos Per Language" />
       <br/>
       <b>📁 Repositories by Language</b>
     </td>
     <td align="center">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hammadxcm&theme=tokyonight" alt="Most Commit Language" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hammadxcm&theme=tokyonight" alt="Most Commit Language" />
       <br/>
       <b>🎯 Commits by Language</b>
     </td>
@@ -1195,12 +1195,12 @@ Zero-dep CLI to kill processes by port
 <table>
   <tr>
     <td align="center">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=hammadxcm&theme=tokyonight" alt="Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hammadxcm&theme=tokyonight" alt="Stats" />
       <br/>
       <b>📈 Overall Statistics</b>
     </td>
     <td align="center">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hammadxcm&theme=tokyonight&utcOffset=5" alt="Productive Time" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hammadxcm&theme=tokyonight&utcOffset=5" alt="Productive Time" />
       <br/>
       <b>🕒 Peak Coding Hours</b>
     </td>
@@ -1210,10 +1210,10 @@ Zero-dep CLI to kill processes by port
 </div>
 
 ### 📈 Activity Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hammadxcm&theme=tokyo-night&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+<img src="https://ghchart.rshah.org/5BCDEC/hammadxcm" alt="Activity Graph" />
 
 ### 🔝 Top Contributions
-<img src="https://github-contributor-stats.vercel.app/api?username=hammadxcm&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hammadxcm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5BCDEC" alt="Top Contributed Repos" />
 
 ### 🐍 Contribution Snake
 <img src="https://raw.githubusercontent.com/hammadxcm/hammadxcm/output/snake.svg" alt="Snake Animation" />
@@ -1392,7 +1392,7 @@ counting of visitors to this page in this section started from April 15, 2025
 <tr>
 <td align="center" width="250">
 <a href="https://www.linkedin.com/learning/certificates/e30b66061cc2080040e0df0c0e173d00a2203112628954ed1355fab6fcc85956" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="55" height="55" />
 <br/>
 <img src="https://img.shields.io/badge/TypeScript-Essential%20Training-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <br/><sub><b>LinkedIn Learning</b></sub>
@@ -1400,7 +1400,7 @@ counting of visitors to this page in this section started from April 15, 2025
 </td>
 <td align="center" width="250">
 <a href="https://www.linkedin.com/learning/certificates/0bf6f582259007a4e436be7004b0f7ed3e8bf9972b6a7dbac68ea2867493aacf" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="55" height="55" />
 <br/>
 <img src="https://img.shields.io/badge/MySQL-Installation%20%26%20Config-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <br/><sub><b>March 2024 • LinkedIn Learning</b></sub>
@@ -1408,7 +1408,7 @@ counting of visitors to this page in this section started from April 15, 2025
 </td>
 <td align="center" width="250">
 <a href="https://www.linkedin.com/learning/certificates/3b36f2ca76a1876379837a9403195e104dd354781a13989cbfcc452188e85a8e" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="55" height="55" />
+<img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="55" height="55" />
 <br/>
 <img src="https://img.shields.io/badge/Git-Learning%20Git%20%26%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <br/><sub><b>LinkedIn Learning</b></sub>
@@ -1422,7 +1422,7 @@ counting of visitors to this page in this section started from April 15, 2025
 <tr>
 <td align="center" width="250">
 <a href="https://www.coursera.org/account/accomplishments/verify/BLQ2MA03WL9N" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="55" height="55" />
 <br/>
 <img src="https://img.shields.io/badge/Python-Programming%20for%20Everybody-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <br/><sub><b>December 2024 • Coursera / University of Michigan</b></sub>
@@ -1430,7 +1430,7 @@ counting of visitors to this page in this section started from April 15, 2025
 </td>
 <td align="center" width="250">
 <a href="https://www.coursera.org/account/accomplishments/verify/J79EC6EVAUDM" target="_blank" rel="noreferrer">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="55" height="55" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="55" height="55" />
 <br/>
 <img src="https://img.shields.io/badge/Python-Data%20Structures-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <br/><sub><b>May 2025 • Coursera / University of Michigan</b></sub>
