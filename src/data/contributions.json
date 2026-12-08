@@ -1,8 +1,38 @@
 {
-  "generatedAt": "2026-12-08T01:37:46.976Z",
+  "generatedAt": "2026-12-08T23:20:47.951Z",
   "username": "hammadxcm",
   "totalCount": 100,
   "contributions": [
+    {
+      "title": "[Fix #15117] Add `AllowConsecutiveConditionals` option to `Style/IfUnlessModifier`",
+      "url": "https://github.com/rubocop/rubocop/pull/15119",
+      "number": 15119,
+      "state": "closed",
+      "mergedAt": "2026-12-08T11:40:02Z",
+      "createdAt": "2026-04-19T17:09:37Z",
+      "additions": 150,
+      "deletions": 1,
+      "changedFiles": 5,
+      "labels": [],
+      "repo": {
+        "fullName": "rubocop/rubocop",
+        "url": "https://github.com/rubocop/rubocop",
+        "stars": 12926,
+        "forks": 3167,
+        "language": "Ruby",
+        "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
+        "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
+        "topics": [
+          "code-formatter",
+          "hacktoberfest",
+          "linter",
+          "rubocop",
+          "ruby",
+          "static-code-analysis"
+        ],
+        "license": "MIT"
+      }
+    },
     {
       "title": "Migrate Organization Partial Export test into new testsuite",
       "url": "https://github.com/keycloak/keycloak/pull/48204",
@@ -22,8 +52,8 @@
       "repo": {
         "fullName": "keycloak/keycloak",
         "url": "https://github.com/keycloak/keycloak",
-        "stars": 38279,
-        "forks": 9304,
+        "stars": 38294,
+        "forks": 9311,
         "language": "Java",
         "description": "Open Source Identity and Access Management For Modern Applications and Services",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/4921466?v=4",
@@ -45,8 +75,8 @@
       "repo": {
         "fullName": "optiscaler/OptiScaler",
         "url": "https://github.com/optiscaler/OptiScaler",
-        "stars": 13378,
-        "forks": 635,
+        "stars": 13407,
+        "forks": 636,
         "language": "C++",
         "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/217212313?v=4",
@@ -86,8 +116,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -114,7 +144,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -150,8 +180,8 @@
       "repo": {
         "fullName": "bitwarden/clients",
         "url": "https://github.com/bitwarden/clients",
-        "stars": 14403,
-        "forks": 2292,
+        "stars": 14414,
+        "forks": 2296,
         "language": "TypeScript",
         "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/15990069?v=4",
@@ -215,8 +245,8 @@
       "repo": {
         "fullName": "vercel/next.js",
         "url": "https://github.com/vercel/next.js",
-        "stars": 144031,
-        "forks": 32681,
+        "stars": 144049,
+        "forks": 32690,
         "language": "JavaScript",
         "description": "The React Framework",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
@@ -258,7 +288,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -286,7 +316,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -314,7 +344,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -342,7 +372,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -370,7 +400,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -398,7 +428,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -422,7 +452,7 @@
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
         "stars": 12926,
-        "forks": 3166,
+        "forks": 3167,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -452,7 +482,7 @@
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
         "stars": 12926,
-        "forks": 3166,
+        "forks": 3167,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -482,7 +512,7 @@
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
         "stars": 12926,
-        "forks": 3166,
+        "forks": 3167,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -544,8 +574,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 213419,
-        "forks": 61777,
+        "stars": 213542,
+        "forks": 61784,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -621,8 +651,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 213419,
-        "forks": 61777,
+        "stars": 213542,
+        "forks": 61784,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -665,8 +695,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 57414,
-        "forks": 6760,
+        "stars": 57453,
+        "forks": 6769,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -688,8 +718,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 57414,
-        "forks": 6760,
+        "stars": 57453,
+        "forks": 6769,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -711,8 +741,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 81958,
-        "forks": 7543,
+        "stars": 82380,
+        "forks": 7486,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -755,8 +785,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 81958,
-        "forks": 7543,
+        "stars": 82380,
+        "forks": 7486,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -799,8 +829,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 81958,
-        "forks": 7543,
+        "stars": 82380,
+        "forks": 7486,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -843,8 +873,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 57414,
-        "forks": 6760,
+        "stars": 57453,
+        "forks": 6769,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -866,8 +896,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -894,7 +924,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -917,8 +947,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 57414,
-        "forks": 6760,
+        "stars": 57453,
+        "forks": 6769,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -945,7 +975,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -968,8 +998,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1000,8 +1030,8 @@
       "repo": {
         "fullName": "bitwarden/clients",
         "url": "https://github.com/bitwarden/clients",
-        "stars": 14403,
-        "forks": 2292,
+        "stars": 14414,
+        "forks": 2296,
         "language": "TypeScript",
         "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/15990069?v=4",
@@ -1037,8 +1067,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1060,8 +1090,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1088,7 +1118,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1111,8 +1141,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1134,8 +1164,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1162,7 +1192,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1214,8 +1244,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 213419,
-        "forks": 61777,
+        "stars": 213542,
+        "forks": 61784,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -1258,8 +1288,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1286,7 +1316,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1309,8 +1339,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1332,8 +1362,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1440,7 +1470,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1468,7 +1498,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1524,8 +1554,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 213419,
-        "forks": 61777,
+        "stars": 213542,
+        "forks": 61784,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -1568,8 +1598,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1591,8 +1621,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1614,8 +1644,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1637,7 +1667,7 @@
       "repo": {
         "fullName": "rspec/rspec-rails",
         "url": "https://github.com/rspec/rspec-rails",
-        "stars": 5271,
+        "stars": 5272,
         "forks": 1040,
         "language": "Ruby",
         "description": "RSpec for Rails 7+",
@@ -1665,7 +1695,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1693,7 +1723,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1721,7 +1751,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1749,7 +1779,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1777,7 +1807,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1805,7 +1835,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1828,8 +1858,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -1856,7 +1886,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1884,7 +1914,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1912,7 +1942,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1940,7 +1970,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1968,7 +1998,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1996,7 +2026,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2024,7 +2054,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2047,8 +2077,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2070,8 +2100,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2093,8 +2123,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2116,8 +2146,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2168,8 +2198,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 213419,
-        "forks": 61777,
+        "stars": 213542,
+        "forks": 61784,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -2217,7 +2247,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2245,7 +2275,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2273,7 +2303,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59219,
+        "stars": 59221,
         "forks": 22958,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2296,7 +2326,7 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1186,
+        "stars": 1189,
         "forks": 155,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
@@ -2324,7 +2354,7 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1186,
+        "stars": 1189,
         "forks": 155,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
@@ -2347,7 +2377,7 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1186,
+        "stars": 1189,
         "forks": 155,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
@@ -2370,8 +2400,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2393,8 +2423,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2416,8 +2446,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2439,8 +2469,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2462,8 +2492,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2485,8 +2515,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2508,8 +2538,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2531,8 +2561,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2554,8 +2584,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2623,8 +2653,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2647,7 +2677,7 @@
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
         "stars": 126,
-        "forks": 65,
+        "forks": 66,
         "language": "Ruby",
         "description": "The RSpec monorepo",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/22388?v=4",
@@ -2669,8 +2699,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2692,8 +2722,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2715,8 +2745,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2738,8 +2768,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2761,8 +2791,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2785,7 +2815,7 @@
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
         "stars": 126,
-        "forks": 65,
+        "forks": 66,
         "language": "Ruby",
         "description": "The RSpec monorepo",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/22388?v=4",
@@ -2808,7 +2838,7 @@
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
         "stars": 126,
-        "forks": 65,
+        "forks": 66,
         "language": "Ruby",
         "description": "The RSpec monorepo",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/22388?v=4",
@@ -2830,8 +2860,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2853,8 +2883,8 @@
       "repo": {
         "fullName": "sidekiq/sidekiq",
         "url": "https://github.com/sidekiq/sidekiq",
-        "stars": 13572,
-        "forks": 2472,
+        "stars": 13574,
+        "forks": 2471,
         "language": "Ruby",
         "description": "Simple, efficient background processing for Ruby",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/124714131?v=4",
@@ -2885,8 +2915,8 @@
       "repo": {
         "fullName": "keycloak/keycloak",
         "url": "https://github.com/keycloak/keycloak",
-        "stars": 38279,
-        "forks": 9304,
+        "stars": 38294,
+        "forks": 9311,
         "language": "Java",
         "description": "Open Source Identity and Access Management For Modern Applications and Services",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/4921466?v=4",
@@ -2908,8 +2938,8 @@
       "repo": {
         "fullName": "vercel/next.js",
         "url": "https://github.com/vercel/next.js",
-        "stars": 144031,
-        "forks": 32681,
+        "stars": 144049,
+        "forks": 32690,
         "language": "JavaScript",
         "description": "The React Framework",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
@@ -2929,34 +2959,6 @@
           "universal",
           "vercel"
         ],
-        "license": "MIT"
-      }
-    },
-    {
-      "title": "Include valid values in ActiveRecord::Enum invalid-value error",
-      "url": "https://github.com/rails/rails/pull/57446",
-      "number": 57446,
-      "state": "merged",
-      "mergedAt": "2026-05-22T22:29:15Z",
-      "createdAt": "2026-05-22T19:36:12Z",
-      "additions": 13,
-      "deletions": 2,
-      "changedFiles": 3,
-      "labels": [
-        {
-          "name": "activerecord",
-          "color": "0b02e1"
-        }
-      ],
-      "repo": {
-        "fullName": "rails/rails",
-        "url": "https://github.com/rails/rails",
-        "stars": 59219,
-        "forks": 22958,
-        "language": "Ruby",
-        "description": "Ruby on Rails",
-        "ownerAvatar": "https://avatars.githubusercontent.com/u/4223?v=4",
-        "topics": ["activejob", "activerecord", "framework", "html", "mvc", "rails", "ruby"],
         "license": "MIT"
       }
     }
