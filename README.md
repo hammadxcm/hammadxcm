@@ -925,7 +925,7 @@ Handling TB-scale data</sub>
 <b>🌙 <a href="https://www.npmjs.com/package/ramadan-cli-pro">ramadan-cli-pro</a></b><br/>
 <sub>Published npm package — TUI dashboard<br/>
 with prayer times, i18n & notifications
-6 stars · 707+ downloads</sub>
+6 stars · 709+ downloads</sub>
 </div>
 </td>
 <td align="center" width="33%">
@@ -935,7 +935,7 @@ with prayer times, i18n & notifications
 <b>💎 <a href="https://rubygems.org/gems/rubocop-hk">rubocop-hk</a></b><br/>
 <sub>Published RubyGem —<br/>
 Modern RuboCop config for Ruby & Rails
-7 stars · 5.9k+ downloads</sub>
+7 stars · 6k+ downloads</sub>
 </div>
 </td>
 <td align="center" width="33%">
