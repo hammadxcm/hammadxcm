@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:41:18.925Z",
+  "generatedAt": "2027-01-01T05:59:49.710Z",
   "username": "hammadxcm",
   "totalCount": 100,
   "contributions": [
@@ -38,8 +38,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -95,8 +95,8 @@
       "repo": {
         "fullName": "vercel/next.js",
         "url": "https://github.com/vercel/next.js",
-        "stars": 144197,
-        "forks": 32179,
+        "stars": 144234,
+        "forks": 32178,
         "language": "JavaScript",
         "description": "The React Framework",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
@@ -138,8 +138,8 @@
       "repo": {
         "fullName": "vercel/next.js",
         "url": "https://github.com/vercel/next.js",
-        "stars": 144197,
-        "forks": 32179,
+        "stars": 144234,
+        "forks": 32178,
         "language": "JavaScript",
         "description": "The React Framework",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
@@ -176,8 +176,8 @@
       "repo": {
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
-        "stars": 12935,
-        "forks": 3204,
+        "stars": 12934,
+        "forks": 3205,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -211,7 +211,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -257,7 +257,7 @@
       "repo": {
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
-        "stars": 127,
+        "stars": 128,
         "forks": 68,
         "language": "Ruby",
         "description": "The RSpec monorepo",
@@ -280,7 +280,7 @@
       "repo": {
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
-        "stars": 127,
+        "stars": 128,
         "forks": 68,
         "language": "Ruby",
         "description": "The RSpec monorepo",
@@ -331,7 +331,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -354,8 +354,8 @@
       "repo": {
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
-        "stars": 12935,
-        "forks": 3204,
+        "stars": 12934,
+        "forks": 3205,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -389,8 +389,8 @@
       "repo": {
         "fullName": "keycloak/keycloak",
         "url": "https://github.com/keycloak/keycloak",
-        "stars": 38826,
-        "forks": 9469,
+        "stars": 38835,
+        "forks": 9470,
         "language": "Java",
         "description": "Open Source Identity and Access Management For Modern Applications and Services",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/4921466?v=4",
@@ -412,8 +412,8 @@
       "repo": {
         "fullName": "optiscaler/OptiScaler",
         "url": "https://github.com/optiscaler/OptiScaler",
-        "stars": 13985,
-        "forks": 668,
+        "stars": 14005,
+        "forks": 671,
         "language": "C++",
         "description": "OptiScaler bridges upscaling/frame gen across GPUs. Supports DLSS2+/XeSS/FSR2+ inputs, replaces native upscalers, enables FSR-FG/XeFG on non-FG titles. Supports Nukem mod for DLSSG-to-FSR3 FG.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/217212313?v=4",
@@ -481,7 +481,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -517,8 +517,8 @@
       "repo": {
         "fullName": "bitwarden/clients",
         "url": "https://github.com/bitwarden/clients",
-        "stars": 14577,
-        "forks": 2371,
+        "stars": 14589,
+        "forks": 2376,
         "language": "TypeScript",
         "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/15990069?v=4",
@@ -582,8 +582,8 @@
       "repo": {
         "fullName": "vercel/next.js",
         "url": "https://github.com/vercel/next.js",
-        "stars": 144197,
-        "forks": 32179,
+        "stars": 144234,
+        "forks": 32178,
         "language": "JavaScript",
         "description": "The React Framework",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
@@ -625,7 +625,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -653,7 +653,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -681,7 +681,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -709,7 +709,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -737,7 +737,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -765,7 +765,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -788,8 +788,8 @@
       "repo": {
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
-        "stars": 12935,
-        "forks": 3204,
+        "stars": 12934,
+        "forks": 3205,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -818,8 +818,8 @@
       "repo": {
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
-        "stars": 12935,
-        "forks": 3204,
+        "stars": 12934,
+        "forks": 3205,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -848,8 +848,8 @@
       "repo": {
         "fullName": "rubocop/rubocop",
         "url": "https://github.com/rubocop/rubocop",
-        "stars": 12935,
-        "forks": 3204,
+        "stars": 12934,
+        "forks": 3205,
         "language": "Ruby",
         "description": "A Ruby static code analyzer and formatter, based on the community Ruby style guide.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/10871348?v=4",
@@ -911,8 +911,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -988,8 +988,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -1032,8 +1032,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 58411,
-        "forks": 6873,
+        "stars": 58436,
+        "forks": 6874,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -1055,8 +1055,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 58411,
-        "forks": 6873,
+        "stars": 58436,
+        "forks": 6874,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -1078,8 +1078,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 89066,
-        "forks": 7931,
+        "stars": 89212,
+        "forks": 7962,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -1122,8 +1122,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 89066,
-        "forks": 7931,
+        "stars": 89212,
+        "forks": 7962,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -1166,8 +1166,8 @@
       "repo": {
         "fullName": "mvanhorn/last30days-skill",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "stars": 89066,
-        "forks": 7931,
+        "stars": 89212,
+        "forks": 7962,
         "language": "Python",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/455140?v=4",
@@ -1210,8 +1210,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 58411,
-        "forks": 6873,
+        "stars": 58436,
+        "forks": 6874,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -1256,8 +1256,8 @@
       "repo": {
         "fullName": "aaif-goose/goose",
         "url": "https://github.com/aaif-goose/goose",
-        "stars": 58411,
-        "forks": 6873,
+        "stars": 58436,
+        "forks": 6874,
         "language": "Rust",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/271095942?v=4",
@@ -1284,7 +1284,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1339,8 +1339,8 @@
       "repo": {
         "fullName": "bitwarden/clients",
         "url": "https://github.com/bitwarden/clients",
-        "stars": 14577,
-        "forks": 2371,
+        "stars": 14589,
+        "forks": 2376,
         "language": "TypeScript",
         "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/15990069?v=4",
@@ -1427,7 +1427,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1501,7 +1501,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1553,8 +1553,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -1625,7 +1625,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1779,7 +1779,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1807,7 +1807,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -1863,8 +1863,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -2004,7 +2004,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2032,7 +2032,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2060,7 +2060,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2088,7 +2088,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2116,7 +2116,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2144,7 +2144,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2195,7 +2195,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2223,7 +2223,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2251,7 +2251,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2279,7 +2279,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2307,7 +2307,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2335,7 +2335,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2363,7 +2363,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2507,8 +2507,8 @@
       "repo": {
         "fullName": "n8n-io/n8n",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 216091,
-        "forks": 62056,
+        "stars": 216173,
+        "forks": 62078,
         "language": "TypeScript",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
@@ -2556,7 +2556,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2584,7 +2584,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2612,7 +2612,7 @@
       "repo": {
         "fullName": "rails/rails",
         "url": "https://github.com/rails/rails",
-        "stars": 59302,
+        "stars": 59312,
         "forks": 22380,
         "language": "Ruby",
         "description": "Ruby on Rails",
@@ -2635,8 +2635,8 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1233,
-        "forks": 168,
+        "stars": 1234,
+        "forks": 170,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/43034731?v=4",
@@ -2663,8 +2663,8 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1233,
-        "forks": 168,
+        "stars": 1234,
+        "forks": 170,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/43034731?v=4",
@@ -2686,8 +2686,8 @@
       "repo": {
         "fullName": "TarteelAI/quranic-universal-library",
         "url": "https://github.com/TarteelAI/quranic-universal-library",
-        "stars": 1233,
-        "forks": 168,
+        "stars": 1234,
+        "forks": 170,
         "language": "Ruby",
         "description": "A comprehensive collection of Quran resources",
         "ownerAvatar": "https://avatars.githubusercontent.com/u/43034731?v=4",
@@ -2916,7 +2916,7 @@
       "repo": {
         "fullName": "quran/quran.com-frontend-next",
         "url": "https://github.com/quran/quran.com-frontend-next",
-        "stars": 1936,
+        "stars": 1935,
         "forks": 640,
         "language": "TypeScript",
         "description": "ARCHIVED: Legacy Quran.com Next.js frontend snapshot. For Quran APIs, use Quran Foundation APIs (https://apis.quran.foundation) — docs at https://api-docs.quran.foundation/docs/quickstart/",
@@ -2939,7 +2939,7 @@
       "repo": {
         "fullName": "quran/quran.com-frontend-next",
         "url": "https://github.com/quran/quran.com-frontend-next",
-        "stars": 1936,
+        "stars": 1935,
         "forks": 640,
         "language": "TypeScript",
         "description": "ARCHIVED: Legacy Quran.com Next.js frontend snapshot. For Quran APIs, use Quran Foundation APIs (https://apis.quran.foundation) — docs at https://api-docs.quran.foundation/docs/quickstart/",
@@ -2985,7 +2985,7 @@
       "repo": {
         "fullName": "rspec/rspec",
         "url": "https://github.com/rspec/rspec",
-        "stars": 127,
+        "stars": 128,
         "forks": 68,
         "language": "Ruby",
         "description": "The RSpec monorepo",
